@@ -1,0 +1,313 @@
+Switching SI Aware to true by default in postroute mode   
+ Reset EOS DB
+Ignoring AAE DB Resetting ...
+#num needed restored net=0
+#need_extraction net=0 (total=27)
+#WARNING (NRDB-976) The TRACK STEP 0.1900 for preferred direction tracks is smaller than the PITCH 0.2000 for LAYER Metal3. This will cause routability problems for NanoRoute.
+#WARNING (NRDB-976) The TRACK STEP 0.1900 for preferred direction tracks is smaller than the PITCH 0.2000 for LAYER Metal5. This will cause routability problems for NanoRoute.
+#Start routing data preparation on Mon Nov 17 13:02:46 2025
+#
+#Minimum voltage of a net in the design = 0.000.
+#Maximum voltage of a net in the design = 1.100.
+#Voltage range [0.000 - 1.100] has 25 nets.
+#Voltage range [0.900 - 1.100] has 1 net.
+#Voltage range [0.000 - 0.000] has 1 net.
+# Metal1       H   Track-Pitch = 0.19000    Line-2-Via Pitch = 0.12500
+# Metal2       V   Track-Pitch = 0.20000    Line-2-Via Pitch = 0.14000
+# Metal3       H   Track-Pitch = 0.19000    Line-2-Via Pitch = 0.14000
+# Metal4       V   Track-Pitch = 0.20000    Line-2-Via Pitch = 0.14000
+# Metal5       H   Track-Pitch = 0.19000    Line-2-Via Pitch = 0.14000
+# Metal6       V   Track-Pitch = 0.20000    Line-2-Via Pitch = 0.17000
+# Metal7       H   Track-Pitch = 0.28500    Line-2-Via Pitch = 0.44500
+#WARNING (NRAG-44) Track pitch is too small compared with line-2-via pitch.
+# Metal8       V   Track-Pitch = 0.20000    Line-2-Via Pitch = 0.38500
+#WARNING (NRAG-44) Track pitch is too small compared with line-2-via pitch.
+# Metal9       H   Track-Pitch = 0.38000    Line-2-Via Pitch = 0.38500
+#WARNING (NRAG-44) Track pitch is too small compared with line-2-via pitch.
+#Monitoring time of adding inner blkg by smac
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 1293.42 (MB), peak = 1366.51 (MB)
+#Regenerating Ggrids automatically.
+#Auto generating G-grids with size=15 tracks, using layer Metal3's pitch = 0.19000.
+#Using automatically generated G-grids.
+#Done routing data preparation.
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 1293.42 (MB), peak = 1366.51 (MB)
+#Extract in post route mode
+#
+#Start tQuantus RC extraction...
+#Start building rc corner(s)...
+#Number of RC Corner = 2
+#Corner rc_fast /opt/cadence/gpdk045/gpdk045_v_6_0/qrc/rcbest/qrcTechFile 25.000000 (real) 
+#Corner rc_slow /opt/cadence/gpdk045/gpdk045_v_6_0/qrc/rcworst/qrcTechFile 25.000000 (real) 
+#Layer metal10_conn does not exist in nanoroute.
+#Layer metal11_conn does not exist in nanoroute.
+#metal1_conn -> Metal1 (1)
+#metal2_conn -> Metal2 (2)
+#metal3_conn -> Metal3 (3)
+#metal4_conn -> Metal4 (4)
+#metal5_conn -> Metal5 (5)
+#metal6_conn -> Metal6 (6)
+#metal7_conn -> Metal7 (7)
+#metal8_conn -> Metal8 (8)
+#metal9_conn -> Metal9 (9)
+#Layer metal10_conn does not exist in nanoroute.
+#Layer metal11_conn does not exist in nanoroute.
+#SADV_On
+# Corner(s) : 
+#rc_fast [25.00] 
+#rc_slow [25.00]
+# Corner id: 0
+# Layout Scale: 1.000000
+# Has Metal Fill model: yes
+# Temperature was set
+# Temperature : 25.000000
+# Ref. Temp   : 25.000000
+# Corner id: 1
+# Layout Scale: 1.000000
+# Has Metal Fill model: yes
+# Temperature was set
+# Temperature : 25.000000
+# Ref. Temp   : 25.000000
+#SADV_Off
+#
+#layer[2] tech width 140 != ict width 160.0
+#
+#layer[3] tech width 140 != ict width 160.0
+#
+#layer[4] tech width 140 != ict width 160.0
+#
+#layer[5] tech width 140 != ict width 160.0
+#
+#layer[6] tech width 140 != ict width 160.0
+#
+#layer[7] tech width 140 != ict width 160.0
+#
+#layer[8] tech width 140 != ict width 160.0
+#
+#layer[9] tech width 140 != ict width 160.0
+#total pattern=286 [22, 1584]
+#Reading previously stored rc_model file ( rc_model.bin ) ...
+#found CAPMODEL /opt/cadence/gpdk045/gpdk045_v_6_0/qrc/rcbest/qrcTechFile
+#found CAPMODEL /opt/cadence/gpdk045/gpdk045_v_6_0/qrc/rcworst/qrcTechFile
+#found RESMODEL /opt/cadence/gpdk045/gpdk045_v_6_0/qrc/rcbest/qrcTechFile 25.000000 
+#found RESMODEL /opt/cadence/gpdk045/gpdk045_v_6_0/qrc/rcworst/qrcTechFile 25.000000 
+#number model r/c [2,2] [22,1584] read
+#0 rcmodel(s) requires rebuild
+#Build RC corners: cpu time = 00:00:01, elapsed time = 00:00:01, memory = 1303.66 (MB), peak = 1366.51 (MB)
+#Start building rc corner(s)...
+#Number of RC Corner = 2
+#Corner rc_fast /opt/cadence/gpdk045/gpdk045_v_6_0/qrc/rcbest/qrcTechFile 25.000000 (real) 
+#Corner rc_slow /opt/cadence/gpdk045/gpdk045_v_6_0/qrc/rcworst/qrcTechFile 25.000000 (real) 
+#Layer metal10_conn does not exist in nanoroute.
+#Layer metal11_conn does not exist in nanoroute.
+#metal1_conn -> Metal1 (1)
+#metal2_conn -> Metal2 (2)
+#metal3_conn -> Metal3 (3)
+#metal4_conn -> Metal4 (4)
+#metal5_conn -> Metal5 (5)
+#metal6_conn -> Metal6 (6)
+#metal7_conn -> Metal7 (7)
+#metal8_conn -> Metal8 (8)
+#metal9_conn -> Metal9 (9)
+#Layer metal10_conn does not exist in nanoroute.
+#Layer metal11_conn does not exist in nanoroute.
+#SADV_On
+# Corner(s) : 
+#rc_fast [25.00] 
+#rc_slow [25.00]
+# Corner id: 0
+# Layout Scale: 1.000000
+# Has Metal Fill model: yes
+# Temperature was set
+# Temperature : 25.000000
+# Ref. Temp   : 25.000000
+# Corner id: 1
+# Layout Scale: 1.000000
+# Has Metal Fill model: yes
+# Temperature was set
+# Temperature : 25.000000
+# Ref. Temp   : 25.000000
+#SADV_Off
+#
+#layer[2] tech width 140 != ict width 160.0
+#
+#layer[3] tech width 140 != ict width 160.0
+#
+#layer[4] tech width 140 != ict width 160.0
+#
+#layer[5] tech width 140 != ict width 160.0
+#
+#layer[6] tech width 140 != ict width 160.0
+#
+#layer[7] tech width 140 != ict width 160.0
+#
+#layer[8] tech width 140 != ict width 160.0
+#
+#layer[9] tech width 140 != ict width 160.0
+#total pattern=286 [22, 1584]
+#Reading previously stored rc_model file ( rc_model.bin ) ...
+#found CAPMODEL /opt/cadence/gpdk045/gpdk045_v_6_0/qrc/rcbest/qrcTechFile
+#found CAPMODEL /opt/cadence/gpdk045/gpdk045_v_6_0/qrc/rcworst/qrcTechFile
+#found RESMODEL /opt/cadence/gpdk045/gpdk045_v_6_0/qrc/rcbest/qrcTechFile 25.000000 
+#found RESMODEL /opt/cadence/gpdk045/gpdk045_v_6_0/qrc/rcworst/qrcTechFile 25.000000 
+#number model r/c [2,2] [22,1584] read
+#0 rcmodel(s) requires rebuild
+#Build RC corners: cpu time = 00:00:01, elapsed time = 00:00:01, memory = 1305.63 (MB), peak = 1366.51 (MB)
+#Start init net ripin tree building
+#Finish init net ripin tree building
+#Cpu time = 00:00:00
+#Elapsed time = 00:00:00
+#Increased memory = 0.00 (MB)
+#Total memory = 1314.07 (MB)
+#Peak memory = 1366.51 (MB)
+#Length limit = 200 pitches
+#opt mode = 2
+#Start routing data preparation on Mon Nov 17 13:02:53 2025
+#
+#Minimum voltage of a net in the design = 0.000.
+#Maximum voltage of a net in the design = 1.100.
+#Voltage range [0.000 - 1.100] has 25 nets.
+#Voltage range [0.900 - 1.100] has 1 net.
+#Voltage range [0.000 - 0.000] has 1 net.
+#Regenerating Ggrids automatically.
+#Auto generating G-grids with size=15 tracks, using layer Metal3's pitch = 0.19000.
+#Using automatically generated G-grids.
+#Done routing data preparation.
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 1314.13 (MB), peak = 1366.51 (MB)
+#Start routing data preparation on Mon Nov 17 13:02:53 2025
+#
+#Minimum voltage of a net in the design = 0.000.
+#Maximum voltage of a net in the design = 1.100.
+#Voltage range [0.000 - 1.100] has 25 nets.
+#Voltage range [0.900 - 1.100] has 1 net.
+#Voltage range [0.000 - 0.000] has 1 net.
+#Regenerating Ggrids automatically.
+#Auto generating G-grids with size=15 tracks, using layer Metal3's pitch = 0.19000.
+#Using automatically generated G-grids.
+#Done routing data preparation.
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 1314.13 (MB), peak = 1366.51 (MB)
+#Init Design Signature = 666935846
+#Start generate extraction boxes.
+#
+#Extract using 30 x 30 Hboxes
+#2x2 initial hboxes
+#Use area based hbox pruning.
+#0/0 hboxes pruned.
+#Complete generating extraction boxes.
+#Extract 1 hboxes with single thread on machine with  Xeon 3.20GHz 22528KB Cache 64CPU...
+#Process 0 special clock nets for rc extraction
+#0 temporary NDR added
+#Total 19 nets were built. 0 nodes added to break long wires. 0 net(s) have incomplete routes.
+#Run Statistics for Extraction:
+#   Cpu time = 00:00:00, elapsed time = 00:00:00 .
+#   Increased memory =     2.62 (MB), total memory =  1316.81 (MB), peak memory =  1366.51 (MB)
+#Simplify RC tree: cpu time = 00:00:00, elapsed time = 00:00:00, memory = 1316.81 (MB), peak = 1366.51 (MB)
+#RC Statistics: 76 Res, 41 Ground Cap, 3 XCap (Edge to Edge)
+#RC V/H edge ratio: 0.44, Avg V/H Edge Length: 1907.05 (44), Avg L-Edge Length: 4989.29 (21)
+#Start writing rcdb into /tmp/innovus_temp_1458980_vlsicad.ecs.umass.edu_oraftery_EG1UGE/nr1458980_wdwDxL.rcdb.d
+#Finish writing rcdb with 97 nodes, 78 edges, and 6 xcaps
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 1312.43 (MB), peak = 1366.51 (MB)
+Restoring parasitic data from file '/tmp/innovus_temp_1458980_vlsicad.ecs.umass.edu_oraftery_EG1UGE/nr1458980_wdwDxL.rcdb.d' ...
+Reading RCDB with compressed RC data.
+Reading RCDB with compressed RC data.
+Begin read_parasitics... (cpu: 0:00:00.0 real: 0:00:00.0 mem: 1408.043M)
+Following multi-corner parasitics specified:
+	/tmp/innovus_temp_1458980_vlsicad.ecs.umass.edu_oraftery_EG1UGE/nr1458980_wdwDxL.rcdb.d (rcdb)
+Reading RCDB with compressed RC data.
+		Cell accumulator_ha has rcdb /tmp/innovus_temp_1458980_vlsicad.ecs.umass.edu_oraftery_EG1UGE/nr1458980_wdwDxL.rcdb.d specified
+Cell accumulator_ha, hinst 
+Reading RCDB with compressed RC data.
+Done read_parasitics... (cpu: 0:00:00.1 real: 0:00:01.0 mem: 1408.043M)
+#
+#Restore RCDB.
+#
+#Complete tQuantus RC extraction.
+#Cpu time = 00:00:08
+#Elapsed time = 00:00:08
+#Increased memory = 19.00 (MB)
+#Total memory = 1312.42 (MB)
+#Peak memory = 1366.51 (MB)
+#
+#0 inserted nodes are removed
+#Final Design Signature = 666935846
+#Start Inst Signature (0)
+#Start Net Signature (25068784)
+#Calculate SNet Signature in MT (62312425)
+#Run time and memory report for RC extraction:
+#RC extraction running on  Xeon 3.20GHz 22528KB Cache 64CPU.
+#Run Statistics for snet signature:
+#   Cpu time = 00:00:00, elapsed time = 00:00:00 .
+#   Increased memory =    -0.02 (MB), total memory =  1302.33 (MB), peak memory =  1366.51 (MB)
+#Run Statistics for net signature:
+#   Cpu time = 00:00:00, elapsed time = 00:00:00 .
+#   Increased memory =     0.00 (MB), total memory =  1302.34 (MB), peak memory =  1366.51 (MB)
+#Run Statistics for inst signature:
+#   Cpu time = 00:00:00, elapsed time = 00:00:00 .
+#   Increased memory =     0.00 (MB), total memory =  1302.34 (MB), peak memory =  1366.51 (MB)
+Starting delay calculation for Setup views
+AAE DB initialization (MEM=1419.12 CPU=0:00:00.0 REAL=0:00:00.0) 
+Starting SI iteration 1 using Infinite Timing Windows
+#################################################################################
+# Design Stage: PostRoute
+# Design Name: accumulator_ha
+# Design Mode: 45nm
+# Analysis Mode: MMMC OCV 
+# Parasitics Mode: SPEF/RCDB
+# Signoff Settings: SI On 
+#################################################################################
+AAE_INFO: 1 threads acquired from CTE.
+Start delay calculation (fullDC) (1 T). (MEM=1427.65)
+Reading RCDB with compressed RC data.
+Total number of fetched objects 19
+AAE_INFO: Total number of nets for which stage creation was skipped for all views 0
+AAE_INFO-618: Total number of nets in the design is 27,  92.6 percent of the nets selected for SI analysis
+End delay calculation. (MEM=1477.18 CPU=0:00:00.0 REAL=0:00:00.0)
+End delay calculation (fullDC). (MEM=1477.18 CPU=0:00:00.1 REAL=0:00:00.0)
+Loading CTE timing window with TwFlowType 0...(CPU = 0:00:00.0, REAL = 0:00:00.0, MEM = 1469.2M)
+Add other clocks and setupCteToAAEClockMapping during iter 1
+Loading CTE timing window is completed (CPU = 0:00:00.0, REAL = 0:00:00.0, MEM = 1469.2M)
+Starting SI iteration 2
+Start delay calculation (fullDC) (1 T). (MEM=1400.3)
+Glitch Analysis: View worst_1v0 -- Total Number of Nets Skipped = 0. 
+Glitch Analysis: View worst_1v0 -- Total Number of Nets Analyzed = 19. 
+Total number of fetched objects 19
+AAE_INFO: Total number of nets for which stage creation was skipped for all views 0
+AAE_INFO-618: Total number of nets in the design is 27,  3.7 percent of the nets selected for SI analysis
+End delay calculation. (MEM=1438.46 CPU=0:00:00.0 REAL=0:00:00.0)
+End delay calculation (fullDC). (MEM=1438.46 CPU=0:00:00.0 REAL=0:00:00.0)
+*** Done Building Timing Graph (cpu=0:00:00.2 real=0:00:00.0 totSessionCpu=0:01:41 mem=1438.5M)
+
+------------------------------------------------------------
+          timeDesign Summary                             
+------------------------------------------------------------
+
+Setup views included:
+ worst_1v0 
+
++--------------------+---------+---------+---------+
+|     Setup mode     |   all   | reg2reg | default |
++--------------------+---------+---------+---------+
+|           WNS (ns):|  8.772  |  8.965  |  8.772  |
+|           TNS (ns):|  0.000  |  0.000  |  0.000  |
+|    Violating Paths:|    0    |    0    |    0    |
+|          All Paths:|    9    |    4    |    9    |
++--------------------+---------+---------+---------+
+
++----------------+-------------------------------+------------------+
+|                |              Real             |       Total      |
+|    DRVs        +------------------+------------+------------------|
+|                |  Nr nets(terms)  | Worst Vio  |  Nr nets(terms)  |
++----------------+------------------+------------+------------------+
+|   max_cap      |      0 (0)       |   0.000    |      0 (0)       |
+|   max_tran     |      0 (0)       |   0.000    |      0 (0)       |
+|   max_fanout   |      0 (0)       |     0      |      0 (0)       |
+|   max_length   |      0 (0)       |     0      |      0 (0)       |
++----------------+------------------+------------+------------------+
+
+Density: 74.074%
+Total number of glitch violations: 0
+------------------------------------------------------------
+Reported timing to dir ./timingReports
+Total CPU time: 8.18 sec
+Total Real time: 8.0 sec
+Total Memory Usage: 1432.464844 Mbytes
+Reset AAE Options

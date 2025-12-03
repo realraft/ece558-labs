@@ -1,0 +1,284 @@
+ 
+****************************************
+Report : cell
+Design : accumulator_ha
+Version: T-2022.03-SP4
+Date   : Mon Nov 17 13:34:33 2025
+****************************************
+
+Attributes:
+    b - black box (unknown)
+    h - hierarchical
+    n - noncombinational
+    r - removable
+    u - contains unmapped logic
+
+Cell                      Reference       Library             Area  Attributes
+--------------------------------------------------------------------------------
+SOUT_reg[0]               DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[1]               DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[2]               DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[3]               DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[4]               DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[5]               DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[6]               DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[7]               DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[8]               DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[9]               DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[10]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[11]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[12]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[13]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[14]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[15]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[16]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[17]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[18]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[19]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[20]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[21]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[22]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[23]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[24]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[25]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[26]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[27]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[28]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[29]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[30]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[31]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[32]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[33]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[34]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[35]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[36]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[37]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[38]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[39]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[40]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[41]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[42]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[43]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[44]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[45]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[46]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[47]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[48]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[49]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[50]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[51]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[52]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[53]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[54]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[55]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[56]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[57]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[58]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[59]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[60]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[61]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[62]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[63]              DFFQXL          slow_vdd1v0       5.4720  n
+U3                        NOR2BX1         slow_vdd1v0       1.3680  
+U4                        NOR2BX1         slow_vdd1v0       1.3680  
+U6                        NOR2BX1         slow_vdd1v0       1.3680  
+U7                        NOR2BX1         slow_vdd1v0       1.3680  
+U8                        NOR2BX1         slow_vdd1v0       1.3680  
+U9                        NOR2BX1         slow_vdd1v0       1.3680  
+U10                       NOR2BX1         slow_vdd1v0       1.3680  
+U11                       NOR2BX1         slow_vdd1v0       1.3680  
+U12                       NOR2BX1         slow_vdd1v0       1.3680  
+U13                       NOR2BX1         slow_vdd1v0       1.3680  
+U14                       NOR2BX1         slow_vdd1v0       1.3680  
+U15                       NOR2BX1         slow_vdd1v0       1.3680  
+U16                       NOR2BX1         slow_vdd1v0       1.3680  
+U17                       NOR2BX1         slow_vdd1v0       1.3680  
+U18                       NOR2BX1         slow_vdd1v0       1.3680  
+U19                       NOR2BX1         slow_vdd1v0       1.3680  
+U20                       NOR2BX1         slow_vdd1v0       1.3680  
+U21                       NOR2BX1         slow_vdd1v0       1.3680  
+U22                       NOR2BX1         slow_vdd1v0       1.3680  
+U23                       NOR2BX1         slow_vdd1v0       1.3680  
+U24                       NOR2BX1         slow_vdd1v0       1.3680  
+U25                       NOR2BX1         slow_vdd1v0       1.3680  
+U26                       NOR2BX1         slow_vdd1v0       1.3680  
+U27                       NOR2BX1         slow_vdd1v0       1.3680  
+U28                       NOR2BX1         slow_vdd1v0       1.3680  
+U29                       NOR2BX1         slow_vdd1v0       1.3680  
+U30                       NOR2BX1         slow_vdd1v0       1.3680  
+U31                       NOR2BX1         slow_vdd1v0       1.3680  
+U32                       NOR2BX1         slow_vdd1v0       1.3680  
+U33                       NOR2BX1         slow_vdd1v0       1.3680  
+U34                       NOR2BX1         slow_vdd1v0       1.3680  
+U35                       NOR2BX1         slow_vdd1v0       1.3680  
+U36                       NOR2BX1         slow_vdd1v0       1.3680  
+U37                       NOR2BX1         slow_vdd1v0       1.3680  
+U38                       NOR2BX1         slow_vdd1v0       1.3680  
+U39                       NOR2BX1         slow_vdd1v0       1.3680  
+U40                       NOR2BX1         slow_vdd1v0       1.3680  
+U41                       NOR2BX1         slow_vdd1v0       1.3680  
+U42                       NOR2BX1         slow_vdd1v0       1.3680  
+U43                       NOR2BX1         slow_vdd1v0       1.3680  
+U44                       NOR2BX1         slow_vdd1v0       1.3680  
+U45                       NOR2BX1         slow_vdd1v0       1.3680  
+U46                       NOR2BX1         slow_vdd1v0       1.3680  
+U47                       NOR2BX1         slow_vdd1v0       1.3680  
+U48                       NOR2BX1         slow_vdd1v0       1.3680  
+U49                       NOR2BX1         slow_vdd1v0       1.3680  
+U50                       NOR2BX1         slow_vdd1v0       1.3680  
+U51                       NOR2BX1         slow_vdd1v0       1.3680  
+U52                       NOR2BX1         slow_vdd1v0       1.3680  
+U53                       NOR2BX1         slow_vdd1v0       1.3680  
+U54                       NOR2BX1         slow_vdd1v0       1.3680  
+U55                       NOR2BX1         slow_vdd1v0       1.3680  
+U56                       NOR2BX1         slow_vdd1v0       1.3680  
+U57                       NOR2BX1         slow_vdd1v0       1.3680  
+U58                       NOR2BX1         slow_vdd1v0       1.3680  
+U59                       NOR2BX1         slow_vdd1v0       1.3680  
+U60                       NOR2BX1         slow_vdd1v0       1.3680  
+U61                       NOR2BX1         slow_vdd1v0       1.3680  
+U62                       NOR2BX1         slow_vdd1v0       1.3680  
+U63                       NOR2BX1         slow_vdd1v0       1.3680  
+U64                       NOR2BX1         slow_vdd1v0       1.3680  
+U65                       NOR2BX1         slow_vdd1v0       1.3680  
+U66                       NOR2BX1         slow_vdd1v0       1.3680  
+U67                       NOR2BX1         slow_vdd1v0       1.3680  
+U68                       BUFX2           slow_vdd1v0       1.7100  
+U69                       BUFX2           slow_vdd1v0       1.7100  
+U70                       BUFX2           slow_vdd1v0       1.7100  
+U71                       BUFX2           slow_vdd1v0       1.7100  
+U72                       BUFX2           slow_vdd1v0       1.7100  
+U73                       BUFX2           slow_vdd1v0       1.7100  
+U74                       AND2X1          slow_vdd1v0       1.3680  
+U75                       AND2X1          slow_vdd1v0       1.3680  
+U76                       AND2X1          slow_vdd1v0       1.3680  
+U77                       AND2X1          slow_vdd1v0       1.3680  
+U78                       AND2X1          slow_vdd1v0       1.3680  
+U79                       AND2X1          slow_vdd1v0       1.3680  
+U80                       AND2X1          slow_vdd1v0       1.3680  
+U81                       AND2X1          slow_vdd1v0       1.3680  
+U82                       AND2X1          slow_vdd1v0       1.3680  
+U83                       AND2X1          slow_vdd1v0       1.3680  
+U84                       AND2X1          slow_vdd1v0       1.3680  
+U85                       AND2X1          slow_vdd1v0       1.3680  
+U86                       AND2X1          slow_vdd1v0       1.3680  
+U87                       AND2X1          slow_vdd1v0       1.3680  
+U88                       AND2X1          slow_vdd1v0       1.3680  
+U89                       AND2X1          slow_vdd1v0       1.3680  
+U90                       AND2X1          slow_vdd1v0       1.3680  
+U91                       AND2X1          slow_vdd1v0       1.3680  
+U92                       AND2X1          slow_vdd1v0       1.3680  
+U93                       AND2X1          slow_vdd1v0       1.3680  
+U94                       AND2X1          slow_vdd1v0       1.3680  
+U95                       AND2X1          slow_vdd1v0       1.3680  
+U96                       AND2X1          slow_vdd1v0       1.3680  
+U97                       AND2X1          slow_vdd1v0       1.3680  
+U98                       AND2X1          slow_vdd1v0       1.3680  
+U99                       AND2X1          slow_vdd1v0       1.3680  
+U100                      AND2X1          slow_vdd1v0       1.3680  
+U101                      AND2X1          slow_vdd1v0       1.3680  
+U102                      AND2X1          slow_vdd1v0       1.3680  
+U103                      AND2X1          slow_vdd1v0       1.3680  
+U104                      AND2X1          slow_vdd1v0       1.3680  
+U105                      AND2X1          slow_vdd1v0       1.3680  
+U106                      AND2X1          slow_vdd1v0       1.3680  
+U107                      AND2X1          slow_vdd1v0       1.3680  
+U108                      AND2X1          slow_vdd1v0       1.3680  
+U109                      AND2X1          slow_vdd1v0       1.3680  
+U110                      AND2X1          slow_vdd1v0       1.3680  
+U111                      AND2X1          slow_vdd1v0       1.3680  
+U112                      AND2X1          slow_vdd1v0       1.3680  
+U113                      AND2X1          slow_vdd1v0       1.3680  
+U114                      AND2X1          slow_vdd1v0       1.3680  
+U115                      AND2X1          slow_vdd1v0       1.3680  
+U116                      AND2X1          slow_vdd1v0       1.3680  
+U117                      AND2X1          slow_vdd1v0       1.3680  
+U118                      AND2X1          slow_vdd1v0       1.3680  
+U119                      AND2X1          slow_vdd1v0       1.3680  
+U120                      AND2X1          slow_vdd1v0       1.3680  
+U121                      AND2X1          slow_vdd1v0       1.3680  
+U122                      AND2X1          slow_vdd1v0       1.3680  
+U123                      AND2X1          slow_vdd1v0       1.3680  
+U124                      AND2X1          slow_vdd1v0       1.3680  
+U125                      AND2X1          slow_vdd1v0       1.3680  
+U126                      AND2X1          slow_vdd1v0       1.3680  
+U127                      AND2X1          slow_vdd1v0       1.3680  
+U128                      AND2X1          slow_vdd1v0       1.3680  
+U129                      AND2X1          slow_vdd1v0       1.3680  
+U130                      AND2X1          slow_vdd1v0       1.3680  
+U131                      AND2X1          slow_vdd1v0       1.3680  
+U132                      AND2X1          slow_vdd1v0       1.3680  
+U133                      AND2X1          slow_vdd1v0       1.3680  
+U134                      AND2X1          slow_vdd1v0       1.3680  
+U135                      AND2X1          slow_vdd1v0       1.3680  
+U136                      AND2X1          slow_vdd1v0       1.3680  
+U137                      AND2X1          slow_vdd1v0       1.3680  
+U138                      BUFX2           slow_vdd1v0       1.7100  
+U139                      BUFX2           slow_vdd1v0       1.7100  
+U140                      XOR2XL          slow_vdd1v0       2.7360  
+U141                      XOR2XL          slow_vdd1v0       2.7360  
+U142                      XOR2XL          slow_vdd1v0       2.7360  
+U143                      XOR2XL          slow_vdd1v0       2.7360  
+U144                      XOR2XL          slow_vdd1v0       2.7360  
+U145                      XOR2XL          slow_vdd1v0       2.7360  
+U146                      XOR2XL          slow_vdd1v0       2.7360  
+U147                      XOR2XL          slow_vdd1v0       2.7360  
+U148                      XOR2XL          slow_vdd1v0       2.7360  
+U149                      XOR2XL          slow_vdd1v0       2.7360  
+U150                      XOR2XL          slow_vdd1v0       2.7360  
+U151                      XOR2XL          slow_vdd1v0       2.7360  
+U152                      XOR2XL          slow_vdd1v0       2.7360  
+U153                      XOR2XL          slow_vdd1v0       2.7360  
+U154                      XOR2XL          slow_vdd1v0       2.7360  
+U155                      XOR2XL          slow_vdd1v0       2.7360  
+U156                      XOR2XL          slow_vdd1v0       2.7360  
+U157                      XOR2XL          slow_vdd1v0       2.7360  
+U158                      XOR2XL          slow_vdd1v0       2.7360  
+U159                      XOR2XL          slow_vdd1v0       2.7360  
+U160                      XOR2XL          slow_vdd1v0       2.7360  
+U161                      XOR2XL          slow_vdd1v0       2.7360  
+U162                      XOR2XL          slow_vdd1v0       2.7360  
+U163                      XOR2XL          slow_vdd1v0       2.7360  
+U164                      XOR2XL          slow_vdd1v0       2.7360  
+U165                      XOR2XL          slow_vdd1v0       2.7360  
+U166                      XOR2XL          slow_vdd1v0       2.7360  
+U167                      XOR2XL          slow_vdd1v0       2.7360  
+U168                      XOR2XL          slow_vdd1v0       2.7360  
+U169                      XOR2XL          slow_vdd1v0       2.7360  
+U170                      XOR2XL          slow_vdd1v0       2.7360  
+U171                      XOR2XL          slow_vdd1v0       2.7360  
+U172                      XOR2XL          slow_vdd1v0       2.7360  
+U173                      XOR2XL          slow_vdd1v0       2.7360  
+U174                      XOR2XL          slow_vdd1v0       2.7360  
+U175                      XOR2XL          slow_vdd1v0       2.7360  
+U176                      XOR2XL          slow_vdd1v0       2.7360  
+U177                      XOR2XL          slow_vdd1v0       2.7360  
+U178                      XOR2XL          slow_vdd1v0       2.7360  
+U179                      XOR2XL          slow_vdd1v0       2.7360  
+U180                      XOR2XL          slow_vdd1v0       2.7360  
+U181                      XOR2XL          slow_vdd1v0       2.7360  
+U182                      XOR2XL          slow_vdd1v0       2.7360  
+U183                      XOR2XL          slow_vdd1v0       2.7360  
+U184                      XOR2XL          slow_vdd1v0       2.7360  
+U185                      XOR2XL          slow_vdd1v0       2.7360  
+U186                      XOR2XL          slow_vdd1v0       2.7360  
+U187                      XOR2XL          slow_vdd1v0       2.7360  
+U188                      XOR2XL          slow_vdd1v0       2.7360  
+U189                      XOR2XL          slow_vdd1v0       2.7360  
+U190                      XOR2XL          slow_vdd1v0       2.7360  
+U191                      XOR2XL          slow_vdd1v0       2.7360  
+U192                      XOR2XL          slow_vdd1v0       2.7360  
+U193                      XOR2XL          slow_vdd1v0       2.7360  
+U194                      XOR2XL          slow_vdd1v0       2.7360  
+U195                      XOR2XL          slow_vdd1v0       2.7360  
+U196                      XOR2XL          slow_vdd1v0       2.7360  
+U197                      XOR2XL          slow_vdd1v0       2.7360  
+U198                      XOR2XL          slow_vdd1v0       2.7360  
+U199                      XOR2XL          slow_vdd1v0       2.7360  
+U200                      XOR2XL          slow_vdd1v0       2.7360  
+U201                      XOR2XL          slow_vdd1v0       2.7360  
+U202                      XOR2XL          slow_vdd1v0       2.7360  
+U203                      XOR2XL          slow_vdd1v0       2.7360  
+--------------------------------------------------------------------------------
+Total 264 cells                                           714.0960
+1

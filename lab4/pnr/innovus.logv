@@ -1,0 +1,38 @@
+[11/17 11:33:07      0s] 
+[11/17 11:33:07      0s] Cadence Innovus(TM) Implementation System.
+[11/17 11:33:07      0s] Copyright 2020 Cadence Design Systems, Inc. All rights reserved worldwide.
+[11/17 11:33:07      0s] 
+[11/17 11:33:07      0s] Version:	v20.10-p004_1, built Thu May 7 20:02:41 PDT 2020
+[11/17 11:33:07      0s] Options:	
+[11/17 11:33:07      0s] Date:		Mon Nov 17 11:33:07 2025
+[11/17 11:33:07      0s] Host:		vlsicad.ecs.umass.edu (x86_64 w/Linux 4.18.0-553.16.1.el8_10.x86_64) (16cores*64cpus*Intel(R) Xeon(R) Silver 4216 CPU @ 2.10GHz 22528KB)
+[11/17 11:33:07      0s] OS:		Red Hat Enterprise Linux release 8.10 (Ootpa)
+[11/17 11:33:07      0s] 
+[11/17 11:33:07      0s] License:
+[11/17 11:33:07      0s] 		invs	Innovus Implementation System	20.1	checkout succeeded
+[11/17 11:33:07      0s] 		8 CPU jobs allowed with the current license(s). Use setMultiCpuUsage to set your required CPU count.
+[11/17 11:33:32      9s] **WARN: (IMPOPT-801):	Genus executable not found in PATH. Install Genus, add the path to the genus executable in the PATH variable and rerun Innovus.
+[11/17 11:33:34     10s] @(#)CDS: Innovus v20.10-p004_1 (64bit) 05/07/2020 20:02 (Linux 2.6.32-431.11.2.el6.x86_64)
+[11/17 11:33:34     10s] @(#)CDS: NanoRoute 20.10-p004_1 NR200413-0234/20_10-UB (database version 18.20.505) {superthreading v1.69}
+[11/17 11:33:34     10s] @(#)CDS: AAE 20.10-p005 (64bit) 05/07/2020 (Linux 2.6.32-431.11.2.el6.x86_64)
+[11/17 11:33:34     10s] @(#)CDS: CTE 20.10-p005_1 () Apr 14 2020 09:14:28 ( )
+[11/17 11:33:34     10s] @(#)CDS: SYNTECH 20.10-b004_1 () Mar 12 2020 22:18:21 ( )
+[11/17 11:33:34     10s] @(#)CDS: CPE v20.10-p006
+[11/17 11:33:34     10s] @(#)CDS: IQuantus/TQuantus 19.1.3-s155 (64bit) Sun Nov 3 18:26:52 PST 2019 (Linux 2.6.32-431.11.2.el6.x86_64)
+[11/17 11:33:34     10s] @(#)CDS: OA 22.60-p028 Tue Dec  3 14:08:48 2019
+[11/17 11:33:34     10s] @(#)CDS: SGN 19.10-d001 (24-May-2019) (64 bit executable, Qt5.9.0)
+[11/17 11:33:34     10s] @(#)CDS: RCDB 11.15.0
+[11/17 11:33:34     10s] @(#)CDS: STYLUS 20.10-p002_1 (03/12/2020 10:11 PDT)
+[11/17 11:33:34     10s] Create and set the environment variable TMPDIR to /tmp/innovus_temp_1438204_vlsicad.ecs.umass.edu_oraftery_pVu2Ly.
+
+[11/17 11:33:34     10s] Change the soft stacksize limit to 0.2%RAM (514 mbytes). Set global soft_stack_size_limit to change the value.
+[11/17 11:33:41     11s] 
+[11/17 11:33:41     11s] **INFO:  MMMC transition support version v31-84 
+[11/17 11:33:41     11s] 
+[11/17 11:33:41     11s] <CMD> set_global _enable_mmmc_by_default_flow      $CTE::mmmc_default
+[11/17 11:33:41     11s] <CMD> suppressMessage ENCEXT-2799
+[11/17 11:33:41     11s] <CMD> getVersion
+[11/17 11:33:41     11s] [INFO] Loading Pegasus 24.13 fill procedures
+[11/17 11:33:42     12s] <CMD> win
+[11/17 13:48:21    758s] 
+[11/17 13:48:21    758s] *** Memory Usage v#1 (Current mem = 685.344M, initial mem = 273.977M) ***

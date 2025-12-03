@@ -1,0 +1,58 @@
+Loading db file '/home/ece558_658_2025/oraftery/ece558-labs/lab4/synth/gpdk045_slow.db'
+Information: Propagating switching activity (low effort zero delay simulation). (PWR-6)
+Warning: Design has unannotated primary inputs. (PWR-414)
+Warning: Design has unannotated sequential cell outputs. (PWR-415)
+ 
+****************************************
+Report : power
+        -analysis_effort low
+Design : accumulator_ha
+Version: T-2022.03-SP4
+Date   : Mon Nov 17 13:35:38 2025
+****************************************
+
+
+Library(s) Used:
+
+    slow_vdd1v0 (File: /home/ece558_658_2025/oraftery/ece558-labs/lab4/synth/gpdk045_slow.db)
+
+
+Operating Conditions: PVT_0P9V_125C   Library: slow_vdd1v0
+Wire Load Model Mode: top
+
+
+Global Operating Voltage = 0.9  
+Power-specific unit information :
+    Voltage Units = 1V
+    Capacitance Units = 1.000000pf
+    Time Units = 1ns
+    Dynamic Power Units = 1mW    (derived from V,C,T units)
+    Leakage Power Units = 1pW
+
+
+Attributes
+----------
+i - Including register clock pin internal power
+
+
+  Cell Internal Power  =  31.3234 uW   (98%)
+  Net Switching Power  = 494.8760 nW    (2%)
+                         ---------
+Total Dynamic Power    =  31.8182 uW  (100%)
+
+Cell Leakage Power     =  14.1121 nW
+
+
+                 Internal         Switching           Leakage            Total
+Power Group      Power            Power               Power              Power   (   %    )  Attrs
+--------------------------------------------------------------------------------------------------
+io_pad             0.0000            0.0000            0.0000            0.0000  (   0.00%)
+memory             0.0000            0.0000            0.0000            0.0000  (   0.00%)
+black_box          0.0000            0.0000            0.0000            0.0000  (   0.00%)
+clock_network  3.0482e-02            0.0000            0.0000        3.0482e-02  (  95.76%)  i
+register       3.6536e-04        5.7676e-05        5.5410e+03        4.2858e-04  (   1.35%)
+sequential         0.0000            0.0000            0.0000            0.0000  (   0.00%)
+combinational  4.7562e-04        4.3720e-04        8.5712e+03        9.2139e-04  (   2.89%)
+--------------------------------------------------------------------------------------------------
+Total          3.1323e-02 mW     4.9488e-04 mW     1.4112e+04 pW     3.1832e-02 mW
+1

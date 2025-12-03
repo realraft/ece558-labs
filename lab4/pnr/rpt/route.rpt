@@ -1,0 +1,56 @@
+*** Statistics for net list accumulator_ha ***
+Number of cells      = 16
+Number of nets       = 19
+Number of tri-nets   = 0
+Number of degen nets = 0
+Number of pins       = 56
+Number of i/os       = 8
+
+Number of nets with    2 terms = 9 (47.4%)
+Number of nets with    3 terms = 4 (21.1%)
+Number of nets with    4 terms = 4 (21.1%)
+Number of nets with    5 terms = 2 (10.5%)
+Number of nets with >=10 terms = 0 (0.0%)
+
+*** 4 Primitives used:
+Primitive NOR2BX1 (4 insts)
+Primitive DFFQXL (4 insts)
+Primitive XOR2XL (4 insts)
+Primitive AND2X1 (4 insts)
+************
+*** Net length and connection length statistics (cell accumulator_ha) ***
+
+Total net length = 1.762e+02 (7.512e+01 1.011e+02)
+
+Avg net length = 9.275e+00 (sigma = 7.304e+00)
+Sqrt of avg square net length = 1.181e+01
+
+Avg connection length = 4.763e+00 (sigma = 2.188e+00)
+Sqrt of avg square connection length = 5.241e+00
+
+Net and connection length distribution:
+
+[length   range   ]      #net #connection
+[0.00e+00 4.00e+00]:        7        8
+[4.00e+00 8.00e+00]:        2       10
+[8.00e+00 1.20e+01]:        3        1
+[1.20e+01 1.60e+01]:        2        0
+[1.60e+01 2.00e+01]:        3        0
+[2.00e+01 2.40e+01]:        2        0
+
+
+Total number of long connections = 0
+Io: nrCon=0
+
+
+Total length: 1.751e+02um, number of vias: 48
+M1(H) length: 4.012e+01um, number of vias: 34
+M2(V) length: 9.789e+01um, number of vias: 14
+M3(H) length: 3.712e+01um, number of vias: 0
+M4(V) length: 0.000e+00um, number of vias: 0
+M5(H) length: 0.000e+00um, number of vias: 0
+M6(V) length: 0.000e+00um, number of vias: 0
+M7(H) length: 0.000e+00um, number of vias: 0
+M8(V) length: 0.000e+00um, number of vias: 0
+M9(H) length: 0.000e+00um
+

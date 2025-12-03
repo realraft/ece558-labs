@@ -1,0 +1,106 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 1
+Design : accumulator_ha
+Version: T-2022.03-SP4
+Date   : Mon Nov 17 13:33:02 2025
+****************************************
+
+Operating Conditions: PVT_0P9V_125C   Library: slow_vdd1v0
+Wire Load Model Mode: top
+
+  Startpoint: SOUT_reg[0]
+              (rising edge-triggered flip-flop clocked by PHI)
+  Endpoint: COUT (output port clocked by PHI)
+  Path Group: PHI
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock PHI (rise edge)                  0.0000     0.0000
+  clock network delay (ideal)            0.0000     0.0000
+  SOUT_reg[0]/CK (DFFQXL)                0.0000     0.0000 r
+  SOUT_reg[0]/Q (DFFQXL)                 0.1747     0.1747 r
+  U119/Y (AND2X1)                        0.1297     0.3044 r
+  U136/Y (AND2X1)                        0.1241     0.4285 r
+  U74/Y (AND2X1)                         0.1241     0.5527 r
+  U75/Y (AND2X1)                         0.1241     0.6768 r
+  U76/Y (AND2X1)                         0.1241     0.8009 r
+  U77/Y (AND2X1)                         0.1241     0.9250 r
+  U120/Y (AND2X1)                        0.1241     1.0492 r
+  U78/Y (AND2X1)                         0.1241     1.1733 r
+  U79/Y (AND2X1)                         0.1241     1.2974 r
+  U80/Y (AND2X1)                         0.1241     1.4215 r
+  U81/Y (AND2X1)                         0.1241     1.5457 r
+  U82/Y (AND2X1)                         0.1241     1.6698 r
+  U121/Y (AND2X1)                        0.1241     1.7939 r
+  U83/Y (AND2X1)                         0.1241     1.9180 r
+  U84/Y (AND2X1)                         0.1241     2.0422 r
+  U85/Y (AND2X1)                         0.1241     2.1663 r
+  U86/Y (AND2X1)                         0.1241     2.2904 r
+  U87/Y (AND2X1)                         0.1241     2.4145 r
+  U122/Y (AND2X1)                        0.1241     2.5386 r
+  U88/Y (AND2X1)                         0.1241     2.6628 r
+  U89/Y (AND2X1)                         0.1241     2.7869 r
+  U90/Y (AND2X1)                         0.1241     2.9110 r
+  U91/Y (AND2X1)                         0.1241     3.0351 r
+  U92/Y (AND2X1)                         0.1241     3.1593 r
+  U123/Y (AND2X1)                        0.1241     3.2834 r
+  U93/Y (AND2X1)                         0.1241     3.4075 r
+  U94/Y (AND2X1)                         0.1241     3.5316 r
+  U95/Y (AND2X1)                         0.1241     3.6558 r
+  U96/Y (AND2X1)                         0.1241     3.7799 r
+  U97/Y (AND2X1)                         0.1241     3.9040 r
+  U124/Y (AND2X1)                        0.1241     4.0281 r
+  U125/Y (AND2X1)                        0.1241     4.1523 r
+  U98/Y (AND2X1)                         0.1241     4.2764 r
+  U99/Y (AND2X1)                         0.1241     4.4005 r
+  U100/Y (AND2X1)                        0.1241     4.5246 r
+  U101/Y (AND2X1)                        0.1241     4.6487 r
+  U126/Y (AND2X1)                        0.1241     4.7729 r
+  U127/Y (AND2X1)                        0.1241     4.8970 r
+  U102/Y (AND2X1)                        0.1241     5.0211 r
+  U103/Y (AND2X1)                        0.1241     5.1452 r
+  U104/Y (AND2X1)                        0.1241     5.2694 r
+  U105/Y (AND2X1)                        0.1241     5.3935 r
+  U128/Y (AND2X1)                        0.1241     5.5176 r
+  U129/Y (AND2X1)                        0.1241     5.6417 r
+  U106/Y (AND2X1)                        0.1241     5.7659 r
+  U107/Y (AND2X1)                        0.1241     5.8900 r
+  U108/Y (AND2X1)                        0.1241     6.0141 r
+  U109/Y (AND2X1)                        0.1241     6.1382 r
+  U130/Y (AND2X1)                        0.1241     6.2624 r
+  U131/Y (AND2X1)                        0.1241     6.3865 r
+  U110/Y (AND2X1)                        0.1241     6.5106 r
+  U111/Y (AND2X1)                        0.1241     6.6347 r
+  U112/Y (AND2X1)                        0.1241     6.7588 r
+  U113/Y (AND2X1)                        0.1241     6.8830 r
+  U132/Y (AND2X1)                        0.1241     7.0071 r
+  U133/Y (AND2X1)                        0.1241     7.1312 r
+  U114/Y (AND2X1)                        0.1241     7.2553 r
+  U115/Y (AND2X1)                        0.1241     7.3795 r
+  U116/Y (AND2X1)                        0.1241     7.5036 r
+  U117/Y (AND2X1)                        0.1241     7.6277 r
+  U134/Y (AND2X1)                        0.1241     7.7518 r
+  U135/Y (AND2X1)                        0.1241     7.8760 r
+  U118/Y (AND2X1)                        0.1241     8.0001 r
+  U137/Y (AND2X1)                        0.1193     8.1194 r
+  COUT (out)                             0.0000     8.1194 r
+  data arrival time                                 8.1194
+
+  clock PHI (rise edge)                2000.0000  2000.0000
+  clock network delay (ideal)            0.0000   2000.0000
+  clock uncertainty                     -0.0500   1999.9500
+  output external delay                 -0.4000   1999.5499
+  data required time                              1999.5499
+  -----------------------------------------------------------
+  data required time                              1999.5499
+  data arrival time                                -8.1194
+  -----------------------------------------------------------
+  slack (MET)                                     1991.4305
+
+
+1

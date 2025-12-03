@@ -1,0 +1,23 @@
+ 
+****************************************
+Report : cell
+Design : part_c
+Version: T-2022.03-SP4
+Date   : Mon Nov 17 15:48:09 2025
+****************************************
+
+Attributes:
+    b - black box (unknown)
+    h - hierarchical
+    n - noncombinational
+    r - removable
+    u - contains unmapped logic
+
+Cell                      Reference       Library             Area  Attributes
+--------------------------------------------------------------------------------
+SOUT_reg                  DFFQXL          slow_vdd1v0       5.4720  n
+U3                        NAND2BX1        slow_vdd1v0       1.3680  
+U4                        BUFX6           slow_vdd1v0       3.0780  
+--------------------------------------------------------------------------------
+Total 3 cells                                               9.9180
+1

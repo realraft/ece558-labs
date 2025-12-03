@@ -1,0 +1,44 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay min
+        -max_paths 1
+Design : accumulator_ha
+Version: T-2022.03-SP4
+Date   : Mon Nov 17 13:35:38 2025
+****************************************
+
+Operating Conditions: PVT_0P9V_125C   Library: slow_vdd1v0
+Wire Load Model Mode: top
+
+  Startpoint: RST (input port clocked by PHI)
+  Endpoint: SOUT_reg[57]
+            (rising edge-triggered flip-flop clocked by PHI)
+  Path Group: PHI
+  Path Type: min
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock PHI (rise edge)                  0.0000     0.0000
+  clock network delay (ideal)            0.0000     0.0000
+  input external delay                   0.1000     0.1000 r
+  RST (in)                               0.0115     0.1115 r
+  U245/Y (INVX1)                         0.0389     0.1505 f
+  SOUT_reg[57]/D (DFFTRXL)               0.0000     0.1505 f
+  data arrival time                                 0.1505
+
+  clock PHI (rise edge)                  0.0000     0.0000
+  clock network delay (ideal)            0.0000     0.0000
+  clock uncertainty                      0.0500     0.0500
+  SOUT_reg[57]/CK (DFFTRXL)              0.0000     0.0500 r
+  library hold time                     -0.0116     0.0384
+  data required time                                0.0384
+  -----------------------------------------------------------
+  data required time                                0.0384
+  data arrival time                                -0.1505
+  -----------------------------------------------------------
+  slack (MET)                                       0.1120
+
+
+1

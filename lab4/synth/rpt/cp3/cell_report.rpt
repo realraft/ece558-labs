@@ -1,0 +1,354 @@
+ 
+****************************************
+Report : cell
+Design : accumulator_ha
+Version: T-2022.03-SP4
+Date   : Mon Nov 17 13:35:38 2025
+****************************************
+
+Attributes:
+    b - black box (unknown)
+    h - hierarchical
+    n - noncombinational
+    r - removable
+    u - contains unmapped logic
+
+Cell                      Reference       Library             Area  Attributes
+--------------------------------------------------------------------------------
+SOUT_reg[0]               DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[1]               DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[2]               DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[3]               DFFHQX1         slow_vdd1v0       5.4720  n
+SOUT_reg[4]               DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[5]               DFFHQX1         slow_vdd1v0       5.4720  n
+SOUT_reg[6]               DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[7]               DFFHQX1         slow_vdd1v0       5.4720  n
+SOUT_reg[8]               DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[9]               DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[10]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[11]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[12]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[13]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[14]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[15]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[16]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[17]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[18]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[19]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[20]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[21]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[22]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[23]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[24]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[25]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[26]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[27]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[28]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[29]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[30]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[31]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[32]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[33]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[34]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[35]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[36]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[37]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[38]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[39]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[40]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[41]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[42]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[43]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[44]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[45]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[46]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[47]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[48]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[49]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[50]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[51]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[52]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[53]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[54]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[55]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[56]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[57]              DFFTRXL         slow_vdd1v0       7.8660  n
+SOUT_reg[58]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[59]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[60]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[61]              DFFTRXL         slow_vdd1v0       7.8660  n
+SOUT_reg[62]              DFFQXL          slow_vdd1v0       5.4720  n
+SOUT_reg[63]              DFFQXL          slow_vdd1v0       5.4720  n
+U68                       XNOR2X1         slow_vdd1v0       2.3940  
+U69                       NOR2BXL         slow_vdd1v0       1.7100  
+U70                       NAND3BX1        slow_vdd1v0       2.0520  
+U71                       NAND3BXL        slow_vdd1v0       1.7100  
+U72                       NAND3BX1        slow_vdd1v0       2.0520  
+U73                       NAND3BX2        slow_vdd1v0       3.0780  
+U74                       NAND3BXL        slow_vdd1v0       1.7100  
+U75                       NAND4X1         slow_vdd1v0       2.0520  
+U76                       NAND3BXL        slow_vdd1v0       1.7100  
+U77                       NOR2BX1         slow_vdd1v0       1.3680  
+U78                       XNOR2X1         slow_vdd1v0       2.3940  
+U79                       INVX1           slow_vdd1v0       0.6840  
+U80                       NOR2BX1         slow_vdd1v0       1.3680  
+U81                       NOR2BX1         slow_vdd1v0       1.3680  
+U82                       INVX1           slow_vdd1v0       0.6840  
+U83                       NOR2BX1         slow_vdd1v0       1.3680  
+U84                       NOR2BX1         slow_vdd1v0       1.3680  
+U85                       NOR2BX1         slow_vdd1v0       1.3680  
+U86                       NOR2BX1         slow_vdd1v0       1.3680  
+U87                       NOR2BX1         slow_vdd1v0       1.3680  
+U88                       NOR2BX1         slow_vdd1v0       1.3680  
+U89                       AND3XL          slow_vdd1v0       2.0520  
+U90                       OR2X1           slow_vdd1v0       1.3680  
+U91                       OR3X1           slow_vdd1v0       2.0520  
+U92                       AND2X1          slow_vdd1v0       1.3680  
+U93                       NAND3BX1        slow_vdd1v0       2.0520  
+U94                       OR3X1           slow_vdd1v0       2.0520  
+U95                       NOR2X1          slow_vdd1v0       1.0260  
+U96                       NOR3X1          slow_vdd1v0       1.7100  
+U97                       INVXL           slow_vdd1v0       0.6840  
+U98                       NAND2X1         slow_vdd1v0       1.0260  
+U99                       XNOR2X1         slow_vdd1v0       2.3940  
+U100                      NAND3BXL        slow_vdd1v0       1.7100  
+U101                      NAND3BXL        slow_vdd1v0       1.7100  
+U102                      NOR2XL          slow_vdd1v0       1.0260  
+U103                      NAND3BXL        slow_vdd1v0       1.7100  
+U104                      NOR2X1          slow_vdd1v0       1.0260  
+U105                      NAND2BX1        slow_vdd1v0       1.3680  
+U106                      XNOR2X1         slow_vdd1v0       2.3940  
+U107                      NAND4XL         slow_vdd1v0       1.7100  
+U108                      NOR2BX1         slow_vdd1v0       1.3680  
+U109                      OR2X1           slow_vdd1v0       1.3680  
+U110                      XNOR2X1         slow_vdd1v0       2.3940  
+U111                      XNOR2X1         slow_vdd1v0       2.3940  
+U112                      AND3XL          slow_vdd1v0       2.0520  
+U113                      NAND2X1         slow_vdd1v0       1.0260  
+U114                      NAND4XL         slow_vdd1v0       1.7100  
+U115                      NOR2XL          slow_vdd1v0       1.0260  
+U116                      INVX1           slow_vdd1v0       0.6840  
+U117                      BUFX2           slow_vdd1v0       1.7100  
+U118                      NAND2X1         slow_vdd1v0       1.0260  
+U119                      OR2X1           slow_vdd1v0       1.3680  
+U120                      NAND2X1         slow_vdd1v0       1.0260  
+U121                      NOR2X1          slow_vdd1v0       1.0260  
+U122                      NAND2X1         slow_vdd1v0       1.0260  
+U123                      NAND2X1         slow_vdd1v0       1.0260  
+U124                      NOR3XL          slow_vdd1v0       1.7100  
+U125                      INVX1           slow_vdd1v0       0.6840  
+U126                      INVX1           slow_vdd1v0       0.6840  
+U127                      NOR2X1          slow_vdd1v0       1.0260  
+U128                      XNOR2X1         slow_vdd1v0       2.3940  
+U129                      INVX1           slow_vdd1v0       0.6840  
+U130                      NOR2X1          slow_vdd1v0       1.0260  
+U131                      XNOR2X1         slow_vdd1v0       2.3940  
+U132                      NOR2X1          slow_vdd1v0       1.0260  
+U133                      XNOR2X1         slow_vdd1v0       2.3940  
+U134                      NOR2X1          slow_vdd1v0       1.0260  
+U135                      XNOR2X1         slow_vdd1v0       2.3940  
+U136                      NOR2X1          slow_vdd1v0       1.0260  
+U137                      XNOR2X1         slow_vdd1v0       2.3940  
+U138                      INVXL           slow_vdd1v0       0.6840  
+U139                      INVXL           slow_vdd1v0       0.6840  
+U140                      NOR2X1          slow_vdd1v0       1.0260  
+U141                      XNOR2X1         slow_vdd1v0       2.3940  
+U142                      INVXL           slow_vdd1v0       0.6840  
+U143                      NOR2X1          slow_vdd1v0       1.0260  
+U144                      XNOR2X1         slow_vdd1v0       2.3940  
+U145                      NOR2X1          slow_vdd1v0       1.0260  
+U146                      XNOR2X1         slow_vdd1v0       2.3940  
+U147                      NOR2X1          slow_vdd1v0       1.0260  
+U148                      XNOR2X1         slow_vdd1v0       2.3940  
+U149                      NOR2X1          slow_vdd1v0       1.0260  
+U150                      XNOR2X1         slow_vdd1v0       2.3940  
+U151                      NOR2X1          slow_vdd1v0       1.0260  
+U152                      XNOR2X1         slow_vdd1v0       2.3940  
+U153                      INVX1           slow_vdd1v0       0.6840  
+U154                      NOR2X1          slow_vdd1v0       1.0260  
+U155                      XNOR2X1         slow_vdd1v0       2.3940  
+U156                      INVX1           slow_vdd1v0       0.6840  
+U157                      NOR2X1          slow_vdd1v0       1.0260  
+U158                      XNOR2X1         slow_vdd1v0       2.3940  
+U159                      INVX1           slow_vdd1v0       0.6840  
+U160                      AND3XL          slow_vdd1v0       2.0520  
+U161                      INVX1           slow_vdd1v0       0.6840  
+U162                      NAND3BXL        slow_vdd1v0       1.7100  
+U163                      INVX1           slow_vdd1v0       0.6840  
+U164                      NAND3BXL        slow_vdd1v0       1.7100  
+U165                      NOR2X1          slow_vdd1v0       1.0260  
+U166                      XNOR2X1         slow_vdd1v0       2.3940  
+U167                      NOR2X1          slow_vdd1v0       1.0260  
+U168                      XNOR2X1         slow_vdd1v0       2.3940  
+U169                      NOR2X1          slow_vdd1v0       1.0260  
+U170                      XNOR2X1         slow_vdd1v0       2.3940  
+U171                      NOR2X1          slow_vdd1v0       1.0260  
+U172                      XNOR2X1         slow_vdd1v0       2.3940  
+U173                      INVX1           slow_vdd1v0       0.6840  
+U174                      NOR2X1          slow_vdd1v0       1.0260  
+U175                      XNOR2X1         slow_vdd1v0       2.3940  
+U176                      INVX1           slow_vdd1v0       0.6840  
+U177                      INVX1           slow_vdd1v0       0.6840  
+U178                      AND3XL          slow_vdd1v0       2.0520  
+U179                      INVX1           slow_vdd1v0       0.6840  
+U180                      NAND3BXL        slow_vdd1v0       1.7100  
+U181                      INVX1           slow_vdd1v0       0.6840  
+U182                      NAND3BXL        slow_vdd1v0       1.7100  
+U183                      NOR2X1          slow_vdd1v0       1.0260  
+U184                      NOR2X1          slow_vdd1v0       1.0260  
+U185                      XNOR2X1         slow_vdd1v0       2.3940  
+U186                      INVX1           slow_vdd1v0       0.6840  
+U187                      AND3XL          slow_vdd1v0       2.0520  
+U188                      INVX1           slow_vdd1v0       0.6840  
+U189                      NAND3BXL        slow_vdd1v0       1.7100  
+U190                      INVX1           slow_vdd1v0       0.6840  
+U191                      NAND3BXL        slow_vdd1v0       1.7100  
+U192                      NOR2X1          slow_vdd1v0       1.0260  
+U193                      XNOR2X1         slow_vdd1v0       2.3940  
+U194                      INVX1           slow_vdd1v0       0.6840  
+U195                      INVX1           slow_vdd1v0       0.6840  
+U196                      NOR2X1          slow_vdd1v0       1.0260  
+U197                      NOR2X1          slow_vdd1v0       1.0260  
+U198                      XNOR2X1         slow_vdd1v0       2.3940  
+U199                      INVX1           slow_vdd1v0       0.6840  
+U200                      INVX1           slow_vdd1v0       0.6840  
+U201                      INVX1           slow_vdd1v0       0.6840  
+U202                      INVX1           slow_vdd1v0       0.6840  
+U203                      NOR2X1          slow_vdd1v0       1.0260  
+U204                      XNOR2X1         slow_vdd1v0       2.3940  
+U205                      NOR2X1          slow_vdd1v0       1.0260  
+U206                      XNOR2X1         slow_vdd1v0       2.3940  
+U207                      NOR2X1          slow_vdd1v0       1.0260  
+U208                      XNOR2X1         slow_vdd1v0       2.3940  
+U209                      NOR2X1          slow_vdd1v0       1.0260  
+U210                      NOR2X1          slow_vdd1v0       1.0260  
+U211                      XNOR2X1         slow_vdd1v0       2.3940  
+U212                      NOR2X1          slow_vdd1v0       1.0260  
+U213                      XNOR2X1         slow_vdd1v0       2.3940  
+U214                      NOR2X1          slow_vdd1v0       1.0260  
+U215                      XNOR2X1         slow_vdd1v0       2.3940  
+U216                      INVX1           slow_vdd1v0       0.6840  
+U217                      NOR2X1          slow_vdd1v0       1.0260  
+U218                      XNOR2X1         slow_vdd1v0       2.3940  
+U219                      INVX1           slow_vdd1v0       0.6840  
+U220                      NAND4X1         slow_vdd1v0       2.0520  
+U221                      INVXL           slow_vdd1v0       0.6840  
+U222                      NOR2X1          slow_vdd1v0       1.0260  
+U223                      XNOR2X1         slow_vdd1v0       2.3940  
+U224                      INVX1           slow_vdd1v0       0.6840  
+U225                      NOR2X1          slow_vdd1v0       1.0260  
+U226                      XNOR2X1         slow_vdd1v0       2.3940  
+U227                      NOR2X1          slow_vdd1v0       1.0260  
+U228                      XNOR2X1         slow_vdd1v0       2.3940  
+U229                      NAND2X1         slow_vdd1v0       1.0260  
+U230                      INVXL           slow_vdd1v0       0.6840  
+U231                      NOR2X1          slow_vdd1v0       1.0260  
+U232                      INVX1           slow_vdd1v0       0.6840  
+U233                      INVX1           slow_vdd1v0       0.6840  
+U234                      INVX1           slow_vdd1v0       0.6840  
+U235                      INVX1           slow_vdd1v0       0.6840  
+U236                      NOR2X1          slow_vdd1v0       1.0260  
+U237                      XNOR2X1         slow_vdd1v0       2.3940  
+U238                      NOR2X1          slow_vdd1v0       1.0260  
+U239                      XNOR2X1         slow_vdd1v0       2.3940  
+U240                      BUFX2           slow_vdd1v0       1.7100  
+U241                      BUFX2           slow_vdd1v0       1.7100  
+U242                      NOR2X1          slow_vdd1v0       1.0260  
+U243                      XNOR2X1         slow_vdd1v0       2.3940  
+U244                      BUFX2           slow_vdd1v0       1.7100  
+U245                      INVX1           slow_vdd1v0       0.6840  
+U246                      OR2X1           slow_vdd1v0       1.3680  
+U247                      NAND3BXL        slow_vdd1v0       1.7100  
+U248                      INVXL           slow_vdd1v0       0.6840  
+U249                      NAND3BXL        slow_vdd1v0       1.7100  
+U250                      NAND3BXL        slow_vdd1v0       1.7100  
+U251                      INVX1           slow_vdd1v0       0.6840  
+U252                      NOR2X1          slow_vdd1v0       1.0260  
+U253                      INVXL           slow_vdd1v0       0.6840  
+U254                      NOR3X1          slow_vdd1v0       1.7100  
+U255                      BUFX2           slow_vdd1v0       1.7100  
+U256                      NOR3XL          slow_vdd1v0       1.7100  
+U257                      NOR3XL          slow_vdd1v0       1.7100  
+U258                      OR3XL           slow_vdd1v0       2.0520  
+U259                      INVX1           slow_vdd1v0       0.6840  
+U260                      INVX1           slow_vdd1v0       0.6840  
+U261                      INVX1           slow_vdd1v0       0.6840  
+U262                      INVX1           slow_vdd1v0       0.6840  
+U263                      INVXL           slow_vdd1v0       0.6840  
+U264                      INVXL           slow_vdd1v0       0.6840  
+U265                      NOR2BX1         slow_vdd1v0       1.3680  
+U266                      INVX1           slow_vdd1v0       0.6840  
+U267                      XOR2XL          slow_vdd1v0       2.7360  
+U268                      NOR2BX1         slow_vdd1v0       1.3680  
+U269                      NOR2BX1         slow_vdd1v0       1.3680  
+U270                      NOR2BX1         slow_vdd1v0       1.3680  
+U271                      XOR2XL          slow_vdd1v0       2.7360  
+U272                      NOR2BX1         slow_vdd1v0       1.3680  
+U273                      XOR2XL          slow_vdd1v0       2.7360  
+U274                      NOR2BX1         slow_vdd1v0       1.3680  
+U275                      XOR2XL          slow_vdd1v0       2.7360  
+U276                      NOR2BX1         slow_vdd1v0       1.3680  
+U277                      NOR2BX1         slow_vdd1v0       1.3680  
+U278                      XOR2XL          slow_vdd1v0       2.7360  
+U279                      NOR2BX1         slow_vdd1v0       1.3680  
+U280                      XOR2XL          slow_vdd1v0       2.7360  
+U281                      NOR2BX1         slow_vdd1v0       1.3680  
+U282                      NOR2BX1         slow_vdd1v0       1.3680  
+U283                      XOR2XL          slow_vdd1v0       2.7360  
+U284                      NOR2BX1         slow_vdd1v0       1.3680  
+U285                      XOR2XL          slow_vdd1v0       2.7360  
+U286                      NOR2BX1         slow_vdd1v0       1.3680  
+U287                      NOR2BX1         slow_vdd1v0       1.3680  
+U288                      XOR2XL          slow_vdd1v0       2.7360  
+U289                      NOR2BX1         slow_vdd1v0       1.3680  
+U290                      XOR2XL          slow_vdd1v0       2.7360  
+U291                      NOR2BX1         slow_vdd1v0       1.3680  
+U292                      XOR2XL          slow_vdd1v0       2.7360  
+U293                      NOR2BX1         slow_vdd1v0       1.3680  
+U294                      NOR2BX1         slow_vdd1v0       1.3680  
+U295                      XOR2XL          slow_vdd1v0       2.7360  
+U296                      NOR2BX1         slow_vdd1v0       1.3680  
+U297                      XOR2XL          slow_vdd1v0       2.7360  
+U298                      NOR2BX1         slow_vdd1v0       1.3680  
+U299                      NOR2BX1         slow_vdd1v0       1.3680  
+U300                      XOR2XL          slow_vdd1v0       2.7360  
+U301                      NOR2BX1         slow_vdd1v0       1.3680  
+U302                      XOR2XL          slow_vdd1v0       2.7360  
+U303                      NOR2BX1         slow_vdd1v0       1.3680  
+U304                      NOR2BX1         slow_vdd1v0       1.3680  
+U305                      XOR2XL          slow_vdd1v0       2.7360  
+U306                      NOR2BX1         slow_vdd1v0       1.3680  
+U307                      NAND4X2         slow_vdd1v0       3.7620  
+U308                      NOR4BBX4        slow_vdd1v0       7.8660  
+U309                      XOR2XL          slow_vdd1v0       2.7360  
+U310                      NOR2BX1         slow_vdd1v0       1.3680  
+U311                      XOR2XL          slow_vdd1v0       2.7360  
+U312                      NOR2BX1         slow_vdd1v0       1.3680  
+U313                      NOR2BX1         slow_vdd1v0       1.3680  
+U314                      XOR2XL          slow_vdd1v0       2.7360  
+U315                      NOR2BX1         slow_vdd1v0       1.3680  
+U316                      XOR2XL          slow_vdd1v0       2.7360  
+U317                      NOR2BX1         slow_vdd1v0       1.3680  
+U318                      NOR2BX1         slow_vdd1v0       1.3680  
+U319                      XOR2XL          slow_vdd1v0       2.7360  
+U320                      NOR2BX1         slow_vdd1v0       1.3680  
+U321                      XOR2XL          slow_vdd1v0       2.7360  
+U322                      NOR2BX1         slow_vdd1v0       1.3680  
+U323                      NOR2BX1         slow_vdd1v0       1.3680  
+U324                      XOR2XL          slow_vdd1v0       2.7360  
+U325                      NOR2BX1         slow_vdd1v0       1.3680  
+U326                      NOR2BX1         slow_vdd1v0       1.3680  
+U327                      NOR2BX1         slow_vdd1v0       1.3680  
+U328                      NOR2BX1         slow_vdd1v0       1.3680  
+U329                      NOR2BX1         slow_vdd1v0       1.3680  
+U330                      AND4XL          slow_vdd1v0       2.3940  
+U331                      AND4XL          slow_vdd1v0       2.3940  
+U332                      NAND3BX1        slow_vdd1v0       2.0520  
+U333                      NOR2BX1         slow_vdd1v0       1.3680  
+U334                      XOR2XL          slow_vdd1v0       2.7360  
+U335                      NOR2BX1         slow_vdd1v0       1.3680  
+U336                      NOR2BX1         slow_vdd1v0       1.3680  
+U337                      AND3XL          slow_vdd1v0       2.0520  
+--------------------------------------------------------------------------------
+Total 334 cells                                           779.7600
+1

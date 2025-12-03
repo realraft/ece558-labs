@@ -1,0 +1,57 @@
+Information: Propagating switching activity (low effort zero delay simulation). (PWR-6)
+Warning: Design has unannotated primary inputs. (PWR-414)
+Warning: Design has unannotated sequential cell outputs. (PWR-415)
+ 
+****************************************
+Report : power
+        -analysis_effort low
+Design : part_c
+Version: T-2022.03-SP4
+Date   : Mon Nov 17 15:47:50 2025
+****************************************
+
+
+Library(s) Used:
+
+    slow_vdd1v0 (File: /home/ece558_658_2025/oraftery/ece558-labs/lab4/synth/gpdk045_slow.db)
+
+
+Operating Conditions: PVT_0P9V_125C   Library: slow_vdd1v0
+Wire Load Model Mode: top
+
+
+Global Operating Voltage = 0.9  
+Power-specific unit information :
+    Voltage Units = 1V
+    Capacitance Units = 1.000000pf
+    Time Units = 1ns
+    Dynamic Power Units = 1mW    (derived from V,C,T units)
+    Leakage Power Units = 1pW
+
+
+Attributes
+----------
+i - Including register clock pin internal power
+
+
+  Cell Internal Power  =   1.4162 uW   (99%)
+  Net Switching Power  =   8.3455 nW    (1%)
+                         ---------
+Total Dynamic Power    =   1.4245 uW  (100%)
+
+Cell Leakage Power     = 153.3961 pW
+
+
+                 Internal         Switching           Leakage            Total
+Power Group      Power            Power               Power              Power   (   %    )  Attrs
+--------------------------------------------------------------------------------------------------
+io_pad             0.0000            0.0000            0.0000            0.0000  (   0.00%)
+memory             0.0000            0.0000            0.0000            0.0000  (   0.00%)
+black_box          0.0000            0.0000            0.0000            0.0000  (   0.00%)
+clock_network  1.4133e-03            0.0000            0.0000        1.4133e-03  (  99.20%)  i
+register       2.1119e-06        8.2833e-06          122.3556        1.0518e-05  (   0.74%)
+sequential         0.0000            0.0000            0.0000            0.0000  (   0.00%)
+combinational  7.4789e-07            0.0000           31.0405        8.4113e-07  (   0.06%)
+--------------------------------------------------------------------------------------------------
+Total          1.4162e-03 mW     8.3455e-06 mW       153.3961 pW     1.4247e-03 mW
+1

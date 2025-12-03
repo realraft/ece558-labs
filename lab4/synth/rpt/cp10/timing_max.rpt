@@ -1,0 +1,106 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 1
+Design : accumulator_ha
+Version: T-2022.03-SP4
+Date   : Mon Nov 17 13:34:55 2025
+****************************************
+
+Operating Conditions: PVT_0P9V_125C   Library: slow_vdd1v0
+Wire Load Model Mode: top
+
+  Startpoint: SOUT_reg[0]
+              (rising edge-triggered flip-flop clocked by PHI)
+  Endpoint: COUT (output port clocked by PHI)
+  Path Group: PHI
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock PHI (rise edge)                  0.0000     0.0000
+  clock network delay (ideal)            0.0000     0.0000
+  SOUT_reg[0]/CK (DFFQXL)                0.0000     0.0000 r
+  SOUT_reg[0]/Q (DFFQXL)                 0.1742     0.1742 r
+  U85/Y (NAND2X1)                        0.0676     0.2418 f
+  U170/Y (NAND2BX1)                      0.1069     0.3487 f
+  U130/Y (INVX1)                         0.0501     0.3987 r
+  U127/Y (NAND3BXL)                      0.1083     0.5070 f
+  U126/Y (INVX1)                         0.0933     0.6003 r
+  U84/Y (NAND3BXL)                       0.1150     0.7153 f
+  U83/Y (INVX1)                          0.0933     0.8086 r
+  U125/Y (NAND3BXL)                      0.1150     0.9236 f
+  U124/Y (INVX1)                         0.0933     1.0170 r
+  U123/Y (NAND3BXL)                      0.1150     1.1320 f
+  U122/Y (INVX1)                         0.0933     1.2253 r
+  U121/Y (NAND3BXL)                      0.1150     1.3403 f
+  U120/Y (INVX1)                         0.0933     1.4336 r
+  U119/Y (NAND3BXL)                      0.1150     1.5486 f
+  U118/Y (INVX1)                         0.0933     1.6419 r
+  U117/Y (NAND3BXL)                      0.1150     1.7569 f
+  U116/Y (INVX1)                         0.0933     1.8502 r
+  U115/Y (NAND3BXL)                      0.1150     1.9652 f
+  U114/Y (INVX1)                         0.0933     2.0586 r
+  U113/Y (NAND3BXL)                      0.1150     2.1736 f
+  U112/Y (INVX1)                         0.0933     2.2669 r
+  U111/Y (NAND3BXL)                      0.1150     2.3819 f
+  U110/Y (INVX1)                         0.0933     2.4752 r
+  U109/Y (NAND3BXL)                      0.1150     2.5902 f
+  U108/Y (INVX1)                         0.0933     2.6835 r
+  U107/Y (NAND3BXL)                      0.1150     2.7985 f
+  U106/Y (INVX1)                         0.0933     2.8918 r
+  U105/Y (NAND3BXL)                      0.1150     3.0068 f
+  U104/Y (INVX1)                         0.0933     3.1002 r
+  U103/Y (NAND3BXL)                      0.1150     3.2152 f
+  U102/Y (INVX1)                         0.0933     3.3085 r
+  U101/Y (NAND3BXL)                      0.1150     3.4235 f
+  U100/Y (INVX1)                         0.0933     3.5168 r
+  U99/Y (NAND3BXL)                       0.1150     3.6318 f
+  U98/Y (INVX1)                          0.0933     3.7251 r
+  U97/Y (NAND3BXL)                       0.1150     3.8401 f
+  U96/Y (INVX1)                          0.0933     3.9334 r
+  U95/Y (NAND3BXL)                       0.1150     4.0484 f
+  U94/Y (INVX1)                          0.0933     4.1418 r
+  U93/Y (NAND3BXL)                       0.1150     4.2568 f
+  U92/Y (INVX1)                          0.0933     4.3501 r
+  U91/Y (NAND3BXL)                       0.1150     4.4651 f
+  U90/Y (INVX1)                          0.0933     4.5584 r
+  U89/Y (NAND3BXL)                       0.1150     4.6734 f
+  U88/Y (INVX1)                          0.0933     4.7667 r
+  U87/Y (NAND3BXL)                       0.1150     4.8817 f
+  U86/Y (INVX1)                          0.0933     4.9750 r
+  U82/Y (NAND3BXL)                       0.1150     5.0901 f
+  U81/Y (INVX1)                          0.0933     5.1834 r
+  U80/Y (NAND3BXL)                       0.1150     5.2984 f
+  U79/Y (INVX1)                          0.0933     5.3917 r
+  U78/Y (NAND3BXL)                       0.1150     5.5067 f
+  U77/Y (INVX1)                          0.0933     5.6000 r
+  U76/Y (NAND3BXL)                       0.1150     5.7150 f
+  U75/Y (INVX1)                          0.0933     5.8083 r
+  U74/Y (NAND3BXL)                       0.1150     5.9233 f
+  U73/Y (INVX1)                          0.0933     6.0166 r
+  U72/Y (NAND3BXL)                       0.1150     6.1317 f
+  U71/Y (INVX1)                          0.0933     6.2250 r
+  U70/Y (NAND3BXL)                       0.1150     6.3400 f
+  U69/Y (INVX1)                          0.0933     6.4333 r
+  U129/Y (NAND3BXL)                      0.1150     6.5483 f
+  U128/Y (INVX1)                         0.0933     6.6416 r
+  U324/Y (AND3XL)                        0.1738     6.8154 r
+  COUT (out)                             0.0000     6.8154 r
+  data arrival time                                 6.8154
+
+  clock PHI (rise edge)                 10.0000    10.0000
+  clock network delay (ideal)            0.0000    10.0000
+  clock uncertainty                     -0.0500     9.9500
+  output external delay                 -0.4000     9.5500
+  data required time                                9.5500
+  -----------------------------------------------------------
+  data required time                                9.5500
+  data arrival time                                -6.8154
+  -----------------------------------------------------------
+  slack (MET)                                       2.7346
+
+
+1

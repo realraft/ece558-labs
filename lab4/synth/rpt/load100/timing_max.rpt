@@ -1,0 +1,41 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 1
+Design : part_c
+Version: T-2022.03-SP4
+Date   : Mon Nov 17 15:47:50 2025
+****************************************
+
+Operating Conditions: PVT_0P9V_125C   Library: slow_vdd1v0
+Wire Load Model Mode: top
+
+  Startpoint: SOUT_reg (rising edge-triggered flip-flop clocked by PHI)
+  Endpoint: SOUT (output port clocked by PHI)
+  Path Group: PHI
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock PHI (rise edge)                  0.0000     0.0000
+  clock network delay (ideal)            0.0000     0.0000
+  SOUT_reg/CK (DFFQX2)                   0.0000     0.0000 r
+  SOUT_reg/Q (DFFQX2)                    0.3416     0.3416 f
+  SOUT (out)                             0.0000     0.3416 f
+  data arrival time                                 0.3416
+
+  clock PHI (rise edge)                  1.0000     1.0000
+  clock network delay (ideal)            0.0000     1.0000
+  clock uncertainty                     -0.0500     0.9500
+  output external delay                 -0.4000     0.5500
+  data required time                                0.5500
+  -----------------------------------------------------------
+  data required time                                0.5500
+  data arrival time                                -0.3416
+  -----------------------------------------------------------
+  slack (MET)                                       0.2084
+
+
+1
