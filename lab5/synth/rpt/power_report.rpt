@@ -1,0 +1,58 @@
+Loading db file '/home/ece558_658_2025/oraftery/ece558-labs/lab5/synth/gpdk045_slow.db'
+Information: Propagating switching activity (low effort zero delay simulation). (PWR-6)
+Warning: Design has unannotated primary inputs. (PWR-414)
+Warning: Design has unannotated sequential cell outputs. (PWR-415)
+ 
+****************************************
+Report : power
+        -analysis_effort low
+Design : tile
+Version: T-2022.03-SP4
+Date   : Wed Dec  3 12:38:44 2025
+****************************************
+
+
+Library(s) Used:
+
+    slow_vdd1v0 (File: /home/ece558_658_2025/oraftery/ece558-labs/lab5/synth/gpdk045_slow.db)
+
+
+Operating Conditions: PVT_0P9V_125C   Library: slow_vdd1v0
+Wire Load Model Mode: top
+
+
+Global Operating Voltage = 0.9  
+Power-specific unit information :
+    Voltage Units = 1V
+    Capacitance Units = 1.000000pf
+    Time Units = 1ns
+    Dynamic Power Units = 1mW    (derived from V,C,T units)
+    Leakage Power Units = 1pW
+
+
+Attributes
+----------
+i - Including register clock pin internal power
+
+
+  Cell Internal Power  =   1.1056 mW   (97%)
+  Net Switching Power  =  29.1199 uW    (3%)
+                         ---------
+Total Dynamic Power    =   1.1347 mW  (100%)
+
+Cell Leakage Power     =   1.7947 uW
+
+
+                 Internal         Switching           Leakage            Total
+Power Group      Power            Power               Power              Power   (   %    )  Attrs
+--------------------------------------------------------------------------------------------------
+io_pad             0.0000            0.0000            0.0000            0.0000  (   0.00%)
+memory             0.0000            0.0000            0.0000            0.0000  (   0.00%)
+black_box          0.0000            0.0000            0.0000            0.0000  (   0.00%)
+clock_network      1.0679            0.0000            0.0000            1.0679  (  93.97%)  i
+register       5.4945e-03        1.1956e-03        6.5940e+05        7.3475e-03  (   0.65%)
+sequential     2.9241e-03        1.4795e-04        5.5539e+04        3.1276e-03  (   0.28%)
+combinational  2.9216e-02        2.7776e-02        1.0798e+06        5.8073e-02  (   5.11%)
+--------------------------------------------------------------------------------------------------
+Total              1.1056 mW     2.9120e-02 mW     1.7947e+06 pW         1.1365 mW
+1

@@ -1,0 +1,68 @@
+@verdi rc file Version 1.0
+[General]
+saveDB = TRUE
+relativePath = FALSE
+saveSingleView = FALSE
+saveNWaveWinId = 
+VerdiVersion = Verdi_W-2024.09
+[KeyNote]
+Line1 = Automatic Backup 0
+Line2 = Save Open Database Information: Yes
+Line3 = Path Option: Absolute Paths
+Line4 = Windows Option: All Windows
+[OneSearch]
+isExisted = TRUE
+[TestBench]
+ConstrViewShow = 0
+InherViewShow = 0
+FSDBMsgShow = 0
+AnnotationShow = 0
+Console = TRUE
+powerDumped = 0
+[fusa]
+fdb_server = 
+fdb_proj = 
+fdb_campaign = 
+fdb_tool = 
+[hb]
+postSimFile = /home/ece558_658_2025/oraftery/ece558-labs/lab5/sim/inter.fsdb
+syncTime = 10000
+viewport = 318 82 900 700 0 0 290 898
+activeNode = "testbench"
+activeScope = "testbench"
+activeFile = "testbench.v"
+interactiveMode = False
+viewType = Source
+simulatorMode = False
+sourceBeginLine = 37
+baMode = False
+srcLineNum = True
+AutoWrap = True
+IdentifyFalseLogic = False
+syncSignal = False
+traceMode = Hierarchical
+showTraceInSchema = True
+paMode = False
+funcMode = False
+powerAwareAnnot = True
+safetyAwareAnnot = True
+amsAnnot = True
+DnDtraceCrossHierOnly = True
+leadingZero = False
+signalPane = False
+SourceVerticalScrollLines = 5
+Scope1 = "testbench"
+rangeSelection = 46 46 1 5 1 1
+sdfCheckUndef = FALSE
+simFlow = FALSE
+[hb.design]
+importCmd = "-simflow" "-dbdir" "./simv.daidir" 
+invokeDir = /home/ece558_658_2025/oraftery/ece558-labs/lab5/sim
+[hb.sourceTab.1]
+scope = testbench
+File = /home/ece558_658_2025/oraftery/ece558-labs/lab5/sim/testbench.v
+Line = 38
+[nMemoryManager]
+WaveformFile = /home/ece558_658_2025/oraftery/ece558-labs/lab5/sim/inter.fsdb
+UserActionNum = 0
+nMemWindowNum = 0

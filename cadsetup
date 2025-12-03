@@ -92,3 +92,9 @@ set path=(/opt/cadence/innovus20/bin $path)
 
 # disable Cadence warning that OS is not supported
 setenv W3264_NO_HOST_CHECK 1
+
+# lab 5
+setenv VCS_HOME /opt/synopsys/vcs/vcs/W-2024.09
+set path = ($VCS_HOME/bin $path)
+setenv VERDI_HOME /opt/synopsys/verdi/verdi/W-2024.09
+set path = ($VERDI_HOME/bin $path)

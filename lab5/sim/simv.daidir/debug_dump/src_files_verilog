@@ -1,0 +1,16 @@
+/home/ece558_658_2025/oraftery/ece558-labs/lab5/rtl/alu_32.v
+/home/ece558_658_2025/oraftery/ece558-labs/lab5/rtl/controller.v
+/home/ece558_658_2025/oraftery/ece558-labs/lab5/rtl/crossbar.v
+/home/ece558_658_2025/oraftery/ece558-labs/lab5/rtl/instruction_decoder.v
+/home/ece558_658_2025/oraftery/ece558-labs/lab5/rtl/matrix_5_arb.v
+/home/ece558_658_2025/oraftery/ece558-labs/lab5/rtl/memory.v
+/home/ece558_658_2025/oraftery/ece558-labs/lab5/rtl/processor.v
+/home/ece558_658_2025/oraftery/ece558-labs/lab5/rtl/ram_dp_ar_aw.v
+/home/ece558_658_2025/oraftery/ece558-labs/lab5/rtl/register_file.v
+/home/ece558_658_2025/oraftery/ece558-labs/lab5/rtl/route_table.v
+/home/ece558_658_2025/oraftery/ece558-labs/lab5/rtl/router.v
+/home/ece558_658_2025/oraftery/ece558-labs/lab5/rtl/syn_fifo.v
+/home/ece558_658_2025/oraftery/ece558-labs/lab5/rtl/system.v
+/home/ece558_658_2025/oraftery/ece558-labs/lab5/rtl/tile.v
+/home/ece558_658_2025/oraftery/ece558-labs/lab5/sim/slow_vdd1v0_basicCells.v
+/home/ece558_658_2025/oraftery/ece558-labs/lab5/sim/testbench.v

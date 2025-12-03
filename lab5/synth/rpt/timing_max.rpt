@@ -1,0 +1,109 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 1
+Design : tile
+Version: T-2022.03-SP4
+Date   : Wed Dec  3 12:38:40 2025
+****************************************
+
+ # A fanout number of 1000 was used for high fanout net computations.
+
+Operating Conditions: PVT_0P9V_125C   Library: slow_vdd1v0
+Wire Load Model Mode: top
+
+  Startpoint: imem/data_o_reg[30]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: dmem/mem_reg[64][7]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                 0.0000     0.0000
+  clock network delay (ideal)                           0.0000     0.0000
+  imem/data_o_reg[30]/CK (DFFQXL)                       0.0000 #   0.0000 r
+  imem/data_o_reg[30]/Q (DFFQXL)                        0.1824     0.1824 f
+  imem/data_o[30] (memory_1)                            0.0000     0.1824 f
+  CPU/Instruction[30] (processor)                       0.0000     0.1824 f
+  CPU/id/instruction[30] (instruction_decoder)          0.0000     0.1824 f
+  CPU/id/U2/Y (BUFX2)                                   0.0754     0.2579 f
+  CPU/id/opcode[4] (instruction_decoder)                0.0000     0.2579 f
+  CPU/Control/opcode[4] (controller)                    0.0000     0.2579 f
+  CPU/Control/U13/Y (OR3XL)                             0.1834     0.4412 f
+  CPU/Control/U16/Y (NOR3BXL)                           0.1019     0.5432 r
+  CPU/Control/U10/Y (INVXL)                             0.0745     0.6177 f
+  CPU/Control/U12/Y (NOR3BX1)                           0.0884     0.7061 r
+  CPU/Control/U6/Y (NAND4X1)                            0.1512     0.8572 f
+  CPU/Control/U3/Y (BUFX2)                              0.1373     0.9946 f
+  CPU/Control/U9/Y (AND3XL)                             0.0705     1.0651 f
+  CPU/Control/U4/Y (NAND2X1)                            0.0760     1.1410 r
+  CPU/Control/ALUOp[0] (controller)                     0.0000     1.1410 r
+  CPU/ALU/operation[0] (alu_32)                         0.0000     1.1410 r
+  CPU/ALU/U18/Y (NAND3BX2)                              0.1472     1.2883 r
+  CPU/ALU/U299/Y (INVX1)                                0.0695     1.3578 f
+  CPU/ALU/U21/Y (BUFX6)                                 0.0992     1.4570 f
+  CPU/ALU/U268/Y (XNOR2X1)                              0.1820     1.6390 r
+  CPU/ALU/r372/U1_0/CO (ADDFX1)                         0.1971     1.8361 r
+  CPU/ALU/r372/U1_1/CO (ADDFX1)                         0.1851     2.0212 r
+  CPU/ALU/r372/U1_2/CO (ADDFX1)                         0.1850     2.2062 r
+  CPU/ALU/r372/U1_3/CO (ADDFX1)                         0.1850     2.3913 r
+  CPU/ALU/r372/U1_4/CO (ADDFX1)                         0.1850     2.5763 r
+  CPU/ALU/r372/U1_5/CO (ADDFX1)                         0.1850     2.7613 r
+  CPU/ALU/r372/U1_6/CO (ADDFX1)                         0.1850     2.9464 r
+  CPU/ALU/r372/U1_7/CO (ADDFX1)                         0.1850     3.1314 r
+  CPU/ALU/r372/U1_8/CO (ADDFX1)                         0.1850     3.3165 r
+  CPU/ALU/r372/U1_9/CO (ADDFX1)                         0.1850     3.5015 r
+  CPU/ALU/r372/U1_10/CO (ADDFX1)                        0.1850     3.6865 r
+  CPU/ALU/r372/U1_11/CO (ADDFX1)                        0.1850     3.8716 r
+  CPU/ALU/r372/U1_12/CO (ADDFX1)                        0.1850     4.0566 r
+  CPU/ALU/r372/U1_13/CO (ADDFX1)                        0.1850     4.2417 r
+  CPU/ALU/r372/U1_14/CO (ADDFX1)                        0.1850     4.4267 r
+  CPU/ALU/r372/U1_15/CO (ADDFX1)                        0.1850     4.6118 r
+  CPU/ALU/r372/U1_16/CO (ADDFX1)                        0.1850     4.7968 r
+  CPU/ALU/r372/U1_17/CO (ADDFX1)                        0.1850     4.9818 r
+  CPU/ALU/r372/U1_18/CO (ADDFX1)                        0.1850     5.1669 r
+  CPU/ALU/r372/U1_19/CO (ADDFX1)                        0.1850     5.3519 r
+  CPU/ALU/r372/U1_20/CO (ADDFX1)                        0.1850     5.5370 r
+  CPU/ALU/r372/U1_21/CO (ADDFX1)                        0.1850     5.7220 r
+  CPU/ALU/r372/U1_22/CO (ADDFX1)                        0.1850     5.9070 r
+  CPU/ALU/r372/U1_23/CO (ADDFX1)                        0.1850     6.0921 r
+  CPU/ALU/r372/U1_24/CO (ADDFX1)                        0.1850     6.2771 r
+  CPU/ALU/r372/U1_25/CO (ADDFX1)                        0.1850     6.4622 r
+  CPU/ALU/r372/U1_26/CO (ADDFX1)                        0.1850     6.6472 r
+  CPU/ALU/r372/U1_27/CO (ADDFX1)                        0.1850     6.8323 r
+  CPU/ALU/r372/U1_28/CO (ADDFX1)                        0.1850     7.0173 r
+  CPU/ALU/r372/U1_29/CO (ADDFX1)                        0.1850     7.2023 r
+  CPU/ALU/r372/U1_30/CO (ADDFX1)                        0.1880     7.3903 r
+  CPU/ALU/r372/U1_31/S (ADDFHXL)                        0.2320     7.6224 f
+  CPU/ALU/U13/Y (AOI22X1)                               0.0694     7.6917 r
+  CPU/ALU/U12/Y (NAND3X1)                               0.1467     7.8384 f
+  CPU/ALU/out_Result[31] (alu_32)                       0.0000     7.8384 f
+  CPU/DataAddress[31] (processor)                       0.0000     7.8384 f
+  U82/Y (OAI21XL)                                       0.1633     8.0017 r
+  dmem/write_en_i (memory_0)                            0.0000     8.0017 r
+  dmem/U1308/Y (BUFX2)                                  0.1917     8.1934 r
+  dmem/U8/Y (BUFX2)                                     0.1694     8.3628 r
+  dmem/U760/Y (NAND2X1)                                 0.1659     8.5287 f
+  dmem/U457/Y (INVX1)                                   0.1660     8.6946 r
+  dmem/U1968/Y (OAI22X1)                                0.1366     8.8313 f
+  dmem/mem_reg[64][7]/D (DFFHQX1)                       0.0000     8.8313 f
+  data arrival time                                                8.8313
+
+  clock clk (rise edge)                                 8.9794     8.9794
+  clock network delay (ideal)                           0.0000     8.9794
+  clock uncertainty                                    -0.0500     8.9294
+  dmem/mem_reg[64][7]/CK (DFFHQX1)                      0.0000     8.9294 r
+  library setup time                                   -0.0963     8.8331
+  data required time                                               8.8331
+  --------------------------------------------------------------------------
+  data required time                                               8.8331
+  data arrival time                                               -8.8313
+  --------------------------------------------------------------------------
+  slack (MET)                                                      0.0018
+
+
+1

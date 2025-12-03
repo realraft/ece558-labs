@@ -1,0 +1,3 @@
+Command Line: /opt/synopsys/verdi/verdi/W-2024.09/platform/LINUXAMD64/bin/Novas -i -simflow -simBin ./simv -simOpt  
+uname(Linux vlsicad.ecs.umass.edu 4.18.0-553.16.1.el8_10.x86_64 #1 SMP Thu Aug 1 04:16:12 EDT 2024 x86_64)
+au time 200.999244 4.649578 0.639394 delta 192520192 192520192 total 1202745344 1202745344

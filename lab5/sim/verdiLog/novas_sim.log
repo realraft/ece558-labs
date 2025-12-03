@@ -1,0 +1,33 @@
+Invoking simulator...
+
+./simv -sml=verdi +UVM_VERDI_TRACE=UVM_AWARE +fsdb+gate=off -ucli2Proc -ucli
+debImport "-i" "-simflow" "-dbdir" "./simv.daidir"
+*Verdi* Loading libsscore_vcs202409.so
+
+*Verdi* : Enable RPC Server(251086)
+
+srcTBInvokeSim
+Chronologic VCS simulator copyright 1991-2024
+Contains Synopsys proprietary information.
+Compiler version W-2024.09_Full64; Runtime version W-2024.09_Full64;  Dec  3 10:29 2025
+Verdi>run
+leaving reset     at time     5160
+Router (0,0) received packet [1,2,01] from PROC  @   5240
+Router (0,1) received packet [1,2,01] from west  @   5280
+Router (0,2) received packet [1,2,01] from west  @   5320
+Router (1,2) received packet [1,2,01] from north @   5360
+Router (0,0) received packet [2,0,02] from PROC  @   5440
+Router (1,0) received packet [2,0,02] from north @   5480
+Router (2,0) received packet [2,0,02] from north @   5520
+Router (0,0) received packet [2,2,03] from PROC  @   5670
+Router (0,1) received packet [2,2,03] from west  @   5710
+Router (0,2) received packet [2,2,03] from west  @   5750
+Router (1,2) received packet [2,2,03] from north @   5790
+Router (2,2) received packet [2,2,03] from north @   5830
+reached end at time                 10000
+testbench.v, 46 :       $stop; 
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 10000
+CPU Time:      0.060 seconds;       Data structure size:   0.3Mb
+Wed Dec  3 10:32:44 2025
+debExit

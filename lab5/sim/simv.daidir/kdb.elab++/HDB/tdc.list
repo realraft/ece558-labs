@@ -1,0 +1,15 @@
+../rtl/alu_32.v
+../rtl/controller.v
+../rtl/crossbar.v
+../rtl/instruction_decoder.v
+../rtl/matrix_5_arb.v
+../rtl/memory.v
+../rtl/processor.v
+../rtl/ram_dp_ar_aw.v
+../rtl/register_file.v
+../rtl/route_table.v
+../rtl/router.v
+../rtl/syn_fifo.v
+../rtl/system.v
+../rtl/tile.v
+testbench.v
